@@ -199,7 +199,7 @@ analise-curadoria-spotify-2023/
 │   ├── 02_limpeza_e_views.sql
 │   └── 03_analise_correlacao.sql
 ├── imagens/
-│   ├── dashboard_executivo.png
+│   ├── dashboard_executivo.jpg
 │   ├── impacto_charts_streams.png
 │   ├── playlists_spotify_streams.png
 │   ├── playlists_apple_streams.png
@@ -217,4 +217,5 @@ analise-curadoria-spotify-2023/
 
 - **Tabelas de origem (BigQuery):** [`track_in_spotify_ativa_BR`](https://docs.google.com/spreadsheets/d/1Wv7oF3y8vQvDTiS_p-kFi7fq6aosTdS4_3j4h4XflYo/edit?gid=725452862#gid=725452862) e [`track_in_competition_ativa_BR`](https://docs.google.com/spreadsheets/d/1FFvjNcq81RjRMzqIH0v1vqqCoXRlukF2RsvQ76TsElU/edit?gid=351130337#gid=351130337)
 - **Scripts SQL completos:** Pasta [`sql/`](sql/)
-- **Dashboard Executivo (PDF):** [`documentos/Dashboard_Executivo.pdf`](documentos/Dashboard_Executivo.pdf)
+- **Dashboard Executivo:** [![Dashboard Executivo](imagens/dashboard_executivo.jpg)](https://datastudio.google.com/embed/reporting/2503abd3-d7b3-432d-96fc-55947af3dd34/page/p_kyujq93z9d)
+*Clique na imagem acima para acessar o painel interativo no Looker Studio.*
